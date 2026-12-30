@@ -6,7 +6,7 @@
 
 Your cloud, code and team access, set up the way large companies do it. Then we keep watch.
 
-[Website](https://app.sundeepbath.com) · [See a demo](https://app.sundeepbath.com/demo) · [Security](https://app.sundeepbath.com/security) · [Talk to us](https://app.sundeepbath.com/#talk)
+[Website](https://sundeepbath.com) · [See a demo](https://jumpstart.sundeepbath.com/demo) · [Security](https://sundeepbath.com/security) · [Talk to us](https://sundeepbath.com/#talk)
 
 ## Our code
 
